@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+    line-height: 1.5;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.user-card, .post-card, .comment-card, .user-info, .post-info {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    box-sizing: border-box; /* Чтобы padding не раздувал блоки */
+
+
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+pre {
+    white-space: pre-wrap;
+    word-break: break-all;
+    margin: 0;
+}
+
+/* ----------------------- INDEX ------------------------- */
+
+.users-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.user-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.user-card button {
+    margin-top: 15px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* ----------------------- USER DETAILS ----------------------------- */
+.user-info {
+    margin-bottom: 20px;
+}
+
+.posts-button {
+    width: 90%;
+    display: block;
+    margin: 20px auto;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.posts-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.post-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.post-info {
+    margin-bottom: 30px;
+}
+
+.comments-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+
+
+
